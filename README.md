@@ -12,7 +12,7 @@ To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its e
 - Synopsys PrimeSim HSPICE / PrimeSim – For circuit simulation and analysis.
 
 ### Process Design Kit (PDK)
-- CMOS technology library (e.g., 180nm, 45nm node)  
+- CMOS technology library (e.g., 180nm, 45nm node)  .
 
 ### Computer System
 - Minimum **4GB RAM** and a **multi-core processor**
